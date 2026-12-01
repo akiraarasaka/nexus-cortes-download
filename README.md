@@ -4,9 +4,9 @@ Programa para Windows que transforma vídeos longos em cortes prontos para TikTo
 
 **[Baixar o instalador](https://github.com/akiraarasaka/nexus-cortes-download/releases/latest/download/NexusCortes-Instalador.exe)** · Windows 10 e 11 (64 bits) · 387 MB
 
-1. Instale e abra o programa: a tela de ativação mostra o código do seu computador.
-2. Compre o serial em **https://nexus-cortes.netlify.app/comprar.html** (Pix, serial na hora).
-3. Cole o serial e clique em Ativar.
+1. Instale e abra o programa. Na tela de ativação, clique em **Comprar o serial**: a página de compra (https://nexus-cortes.netlify.app/comprar.html) abre já com o código do seu computador.
+2. Pague com Pix: o serial aparece na tela assim que o pagamento é confirmado.
+3. Copie o serial, cole no programa e clique em Ativar.
 
 Ajuda: https://nexus-cortes.netlify.app/suporte.html
 
